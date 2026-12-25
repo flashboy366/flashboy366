@@ -23,7 +23,7 @@ https://demonicarthas.github.io/games/gamejams/TotP.mp4
 
 ## PDF CV
 
-[Google Drive](https://drive.google.com/drive/folders/1PAUNEQBmpUDLiWeTv9Vn4VU_0hDRq051?usp=drive_link)
+[Google Drive](https://drive.google.com/file/d/1yd8nGZViei0vXx0idsrNkSHt4bxxXI6r/view?usp=sharing)
 
 ## Contact me!
 
