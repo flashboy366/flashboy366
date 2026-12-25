@@ -1,38 +1,25 @@
 ## Hello 👾
 
-I am a software engineer with an experience in fullstack web development, currently focusing on game development, specifically gameplay/graphics programming, with a touch of game design.
+I am a software engineer, currently focusing on gameplay programming.
 
 ## Solo published games
 
 Steam release:
 [Planetris](https://store.steampowered.com/app/3846730/Planetris/)
 
-itch.io:
-[Milky Fox](https://milky-fox.itch.io/)
+## My tech exploration repos
 
-## My repos
-
-Game Development:
 - [EcoSimEntities](https://github.com/Platonov-GameDev/EcoSimEntities) (Unity, ECS/Unity.Entities, Burst Compiler, Jobs System, Data-Oriented-Design, optimization)
 - [Black-Hole-Exorcist](https://github.com/Platonov-GameDev/Black-Hole-Exorcist) (Godot, GLSL shaders, screen-space distortion shaders)
 - [Super-Sand](https://github.com/Platonov-GameDev/Super-Sand) (Godot, multithreading, compute shaders, real-time procedural generation)
-- [revolver_mastery](https://github.com/Platonov-GameDev/revolver_mastery) (Godot)
 - [Gravity-Samurai](https://github.com/Platonov-GameDev/Gravity-Samurai) (Godot, 3D math, linear algebra, quaternions)
 - [Snow-World](https://github.com/Platonov-GameDev/Snow-World) (Odin (C, but better), Raylib)
-- [audio_synced_slasher](https://github.com/Platonov-GameDev/audio_synced_slasher) (C++, SDL)
 
-Machine Learning:
-- [FPV-trick-detection](https://github.com/Platonov-CV/fpv-trick-detection)
-- [box-measurement](https://github.com/Platonov-CV/box-measurement)
+## Currently working on
 
-Web Development:
-- [otodub-frontend](https://github.com/flashboy366/octodub-frontend)
-- [technodom-orders](https://github.com/flashboy366/technodom-orders)
-- [grand-capital-test](https://github.com/flashboy366/grand-capital-test)
-- [delivery-orders-map](https://github.com/flashboy366/delivery-orders-map)
-- [text](https://github.com/flashboy366/text)
-- [payments](https://github.com/flashboy366/payments)
-- [authentication-test](https://github.com/flashboy366/authentication-test)
+Volunteer-based RPG project in Unreal Engine - Gameplay Programming in C++/Blueprints
+
+https://demonicarthas.github.io/games/gamejams/TotP.mp4
 
 ## PDF CV
 
